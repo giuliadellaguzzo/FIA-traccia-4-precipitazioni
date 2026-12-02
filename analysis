@@ -1,0 +1,12 @@
+def compute_station_stats(records):
+    """records: lista di dizionari (già filtrati per data).
+    Restituisce una lista di dizionari, uno per stazione, ordinata per stazione:
+    {"station": "S01", "total_rainfall": float,
+     "rainy_days_pct": float, "mean_rainfall_rainy_days": float}
+    (valori non arrotondati)"""
+
+def driest_station(stats):
+    """stats: l'output di compute_station_stats.
+    Restituisce l'id della stazione con la % più alta di giorni senza pioggia
+    (a parità, la prima in ordine alfabetico)."""
+    
